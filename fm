@@ -1,4 +1,8 @@
-#!/usr/bin/env python3
+#!/usr/bin/env -S uv run --script
+# /// script
+# requires-python = ">=3.10"
+# dependencies = ["send2trash"]
+# ///
 import sys
 import os
 from pathlib import Path
@@ -12,11 +16,7 @@ import readline
 import shlex
 import shutil
 import subprocess
-try:
-	import send2trash
-except ImportError:
-	print("Cannot import send2trash. Try installing it (e.g. through the python3-send2trash package in your distribution).")
-	sys.exit(1)
+import send2trash
 
 
 def readchar():
